@@ -128,4 +128,4 @@ If you use ArcLight in your research, please cite our work:
 
 ## 🤗 Acknowledgement
 
-We draw lots of design inspiration from the popular framework [llama.cpp](https://github.com/ggml-org/llama.cpp). In addition, our v1.0 release almost fully transplants its operator library and KV cache management approach. We would like to express our heartfelt thanks to the initiators and contributors of that project!
+We draw lots of design inspiration from the popular framework [llama.cpp](https://github.com/ggml-org/llama.cpp). In addition, our v1.0 release almost fully transplants its operator library and KV cache management approach. We would like to express our heartfelt thanks to the initiators and contributors of that project! We would also like to express our sincere thanks to the THU Kunpeng & Ascend Center of Cultivation for their support.
